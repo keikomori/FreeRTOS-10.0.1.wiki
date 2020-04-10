@@ -14,7 +14,7 @@ No site da Texas Instruments você poderá encontrar várias distribuições.
 
 [Guia de instalação MacOS](http://software-dl.ti.com/ccs/esd/documents/ccsv9_macos_host_support.html)
 
-### 2. Para este projeto utilizamos o TIVA C, então para a instalação selecionamos as seguintes  selecione:
+### 2. Para este projeto utilizamos o TIVA C:
 
         Custom Installation >> next
  
