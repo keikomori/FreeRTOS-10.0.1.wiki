@@ -2,7 +2,7 @@
 
 No site da Texas Instruments você poderá encontrar várias distribuições.
 
-2. Quando iniciar a instalação selecione:
+### 2. Quando iniciar a instalação selecione:
 
         Custom Installation >> next
  
@@ -10,3 +10,7 @@ No site da Texas Instruments você poderá encontrar várias distribuições.
 
         Spectrum Digital Debug Probes and Boards >> finish
 
+
+***
+
+Você pode encontrar mais informações no site da Texas Instruments
