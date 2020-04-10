@@ -26,5 +26,3 @@ No site da Texas Instruments você poderá encontrar várias distribuições.
 ***
 
 Você pode encontrar mais informações no site da Texas Instruments.
-
-[Guia de instalação Windows](https://software-dl.ti.com/ccs/esd/documents/users_guide/ccs_installation.html)
